@@ -85,13 +85,13 @@ Credential tools:
 | `census_credential_rotate` | high-risk mutation | `authorizationKey` / admin scope; replaces Vault key |
 | `census_credential_delete` | high-risk mutation | `authorizationKey` / admin scope; deletes scoped key |
 
-API keys are optional for Census data calls, but a scoped key can be provisioned for operator usage or higher Census request capacity. It is stored at:
+A Census API key is required for data calls and is provisioned as a scoped Vault secret. It is stored at:
 
 ```text
 census-cbp-mcp/tenants/<tenant>/<users|accounts>/<principal>/credentials/census/api-key
 ```
 
-The key is never placed in Postgres, task state, schedules, logs, query output, URL output, or agent memory. The adapter adds it only when configured to the outbound query sent to `https://api.census.gov`, then returns no URL containing it. Set/rotate requires a configured `MCP_ADMIN_AUTH_KEY` in key mode or `mcp:admin` in scope mode.
+The key is never placed in Postgres, task state, schedules, logs, query output, URL output, or agent memory. The adapter resolves it for each outbound request to `https://api.census.gov`, then returns no URL containing it. Calls fail with an actionable prerequisite error if no key is configured. Set/rotate requires a configured `MCP_ADMIN_AUTH_KEY` in key mode or `mcp:admin` in scope mode.
 
 ## Preserved infrastructure tools
 
@@ -211,7 +211,7 @@ OAuth2 introspection can require scopes from the identity provider and map provi
 | `mcp:proxy:initialize` | Trusted Apify/MCPize bootstrap identity | `proxy_user_initialize` only | mutating |
 | `mcp:agent-config:admin` | OAuth scope mode; `mcp:admin` also satisfies it | Agent configuration create/update/delete and credential-reference administration | admin-only |
 
-The upstream Census API does not use OAuth for these datasets. Its optional API key is a Vault-managed query parameter, not an OAuth access token or MCP scope. HTTP OAuth clients must request the provider scopes that their configured `SCOPE_MAP` maps to the exact MCP scopes above. Mutating callers use `mcp:write` or the applicable admin scope in scope mode; `MCP_ADMIN_AUTH_KEY` is the additional legacy admin gate in key mode.
+The upstream Census API does not use OAuth for these datasets. Its required API key is a Vault-managed query parameter, not an OAuth access token or MCP scope. HTTP OAuth clients must request the provider scopes that their configured `SCOPE_MAP` maps to the exact MCP scopes above. Mutating callers use `mcp:write` or the applicable admin scope in scope mode; `MCP_ADMIN_AUTH_KEY` is the additional legacy admin gate in key mode.
 
 With named providers, `REQUIRED_SCOPES` lists provider scopes that must be present in the introspected token. `SCOPE_MAP` maps those provider scopes to MCP scopes. For example:
 
@@ -295,7 +295,7 @@ npm run inventory:check
 npm test
 ```
 
-`tests/census-service.test.js` checks all 63 mappings, optional API-key behavior, redaction, scoped Vault paths, allowlisting, and read-only behavior. `tests/server.integration.test.js` covers generated tool registration, admin failures, redaction, and suggestions. Existing tests retain stdio/HTTP, the plaintext TLS-disabled default, opt-in native TLS validation and HTTPS behavior, OAuth, Vault token fallback/lifecycle, Vault Agent listener/both modes, agent/A2A, pg-boss, schedules, rotation, namespace collision, and production-Vault behavior.
+`tests/census-service.test.js` checks all 63 mappings, required API-key behavior, non-JSON upstream errors, redaction, scoped Vault paths, allowlisting, and read-only behavior. `tests/server.integration.test.js` covers generated tool registration, admin failures, redaction, and suggestions. Existing tests retain stdio/HTTP, the plaintext TLS-disabled default, opt-in native TLS validation and HTTPS behavior, OAuth, Vault token fallback/lifecycle, Vault Agent listener/both modes, agent/A2A, pg-boss, schedules, rotation, namespace collision, and production-Vault behavior.
 
 Live Postgres agent/scheduling tests are opt-in with `MCP_AGENT_TEST_DATABASE_URL` and are reported as skipped when not configured. The base suite uses deterministic mocks/fixtures for Census and controlled scheduling.
 

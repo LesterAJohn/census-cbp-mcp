@@ -59,7 +59,7 @@ async function buildInventory() {
         title: dataset.title ?? "",
         description: dataset.description ?? "",
         classification: "read-only",
-        permissions: ["public Census API data; optional scoped Census API key"],
+        permissions: ["public Census API data; scoped Census API key required"],
         available: true,
         implementationStatus: "implemented",
         metadata: {

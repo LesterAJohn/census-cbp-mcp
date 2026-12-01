@@ -7,7 +7,7 @@
   `bfbf26a6939a3c3c387a34bd2461f1bb5d0b8eec`.
 - Added a deterministic 63-dataset CBP/ZBP inventory covering CBP 1986-2023 and
   ZBP 1994-2018, dedicated MCP query tools, schema metadata tools, and
-  optional tenant/principal-scoped Census API key management.
+  required tenant/principal-scoped Census API key management.
 
 - Integrated upstream trusted Apify/MCPize proxy caller initialization, scope mapping, deployment runbooks, and proxy identity forwarding. Proxy principals use deterministic hashed platform IDs to prevent collisions in Census Vault paths.
 

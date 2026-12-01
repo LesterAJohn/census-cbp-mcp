@@ -294,7 +294,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -320,7 +320,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -346,7 +346,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -372,7 +372,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -398,7 +398,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -424,7 +424,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -450,7 +450,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -476,7 +476,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -502,7 +502,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -528,7 +528,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -554,7 +554,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -580,7 +580,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -606,7 +606,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -632,7 +632,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -658,7 +658,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -684,7 +684,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -710,7 +710,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -736,7 +736,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -762,7 +762,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -788,7 +788,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -814,7 +814,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -840,7 +840,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -866,7 +866,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -892,7 +892,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -918,7 +918,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -944,7 +944,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -970,7 +970,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -996,7 +996,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1022,7 +1022,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1048,7 +1048,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1074,7 +1074,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1100,7 +1100,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1126,7 +1126,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1152,7 +1152,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1178,7 +1178,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1204,7 +1204,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1230,7 +1230,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1256,7 +1256,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1282,7 +1282,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1308,7 +1308,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1334,7 +1334,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1360,7 +1360,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1386,7 +1386,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides economic data by industry at the U.S., State, County and Metropolitan Area levels. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. CBP provides statistics for businesses with paid employees for the U.S., Puerto Rico, and the Island Areas. Census Bureau staff identified a processing error that affects selected data from the 2014 County Business Patterns (CBP). As a result, we suppressed 2014 employment and payroll totals in the Health Care and Social Assistance sector (Sector 62) for the following geographies: U.S.; Michigan; Battle Creek, MI metro area; Calhoun County, MI; and the 3rd congressional district of Michigan. This processing error did not affect other sectors. While suppressed values can be derived by subtraction, we do not recommend using the derived values in any analyses.  The Census Bureau plans to release revised statistics at a later date.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1412,7 +1412,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code.  This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries by 5-digit ZIP Code.  All Industries is set using SIC=00 from 1994 to 1997 and then with NAICS=00 from 1998 to present.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1438,7 +1438,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1464,7 +1464,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1490,7 +1490,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1516,7 +1516,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1542,7 +1542,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1568,7 +1568,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1594,7 +1594,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1620,7 +1620,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1646,7 +1646,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1672,7 +1672,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1698,7 +1698,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas, analyzing economic changes over time, and as a benchmark for other statistical series, surveys, and databases between economic censuses. Businesses use the data for analyzing market potential, measuring the effectiveness of sales and advertising programs, setting sales quotas, and developing budgets. Government agencies use the data for administration and planning.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1724,7 +1724,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1750,7 +1750,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- thru 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1776,7 +1776,7 @@
       "description": "ZIP Code Business Patterns (ZBP) is an annual series that provides economic data by ZIP Code. This table includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll for All Industries (NAICS 00) by 5-digit ZIP Code.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1802,7 +1802,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- thru 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1828,7 +1828,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- thru 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1854,7 +1854,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- thru 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1880,7 +1880,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- through 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",
@@ -1906,7 +1906,7 @@
       "description": "County Business Patterns (CBP) is an annual series that provides sub-national economic data by industry for establishments with paid employees. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. Data for establishments are presented by geographic area, 2- through 6-digit NAICS industry, Legal Form of Organization (U.S. and state only), and employment size of the establishment.",
       "classification": "read-only",
       "permissions": [
-        "public Census API data; optional scoped Census API key"
+        "public Census API data; scoped Census API key required"
       ],
       "available": true,
       "implementationStatus": "implemented",

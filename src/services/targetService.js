@@ -180,8 +180,8 @@ export class TargetServiceClient {
       throw Object.assign(new Error("Census request is outside the configured official Census API origin"), { status: 400 });
     }
     if (includeCredential) {
-      const key = await this.resolveCredential(scope, { required: false });
-      if (key) target.searchParams.set("key", key);
+      const key = await this.resolveCredential(scope);
+      target.searchParams.set("key", key);
     }
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), this.timeoutMs);
@@ -198,6 +198,16 @@ export class TargetServiceClient {
         const error = new Error(`Census API request failed: ${target.pathname} -> ${response.status}`);
         error.status = response.status;
         error.response = parsed;
+        throw error;
+      }
+      if (includeCredential && !contentType.toLowerCase().includes("application/json")) {
+        const error = new Error(
+          `Census API returned an unexpected non-JSON response for ${target.pathname}; verify the scoped API key and upstream request parameters`
+        );
+        error.status = 502;
+        error.response = contentType.toLowerCase().includes("text/html") && /missing key|invalid key/i.test(text)
+          ? { error: "missing_or_invalid_api_key" }
+          : undefined;
         throw error;
       }
       return {

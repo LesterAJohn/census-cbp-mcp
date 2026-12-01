@@ -159,7 +159,7 @@ const TOOL_CATALOG = [
     name: "census_query_dataset",
     category: "read-only",
     risk: "medium",
-    description: "Query an inventoried CBP or ZBP dataset, optionally using the user's Vault-scoped Census API key.",
+    description: "Query an inventoried CBP or ZBP dataset using the user's required Vault-scoped Census API key.",
     requiresAuthorizationKey: false,
     parameters: [
       { name: "year", type: "integer", required: true },
@@ -1223,7 +1223,7 @@ export function createMcpServer({
   server.registerTool(
     "census_query_dataset",
     {
-      description: "Query an inventoried official CBP or ZBP dataset. A configured Census API key is loaded from scoped Vault storage; queries also work without one.",
+      description: "Query an inventoried official CBP or ZBP dataset. The required Census API key is loaded from scoped Vault storage.",
       inputSchema: censusQuerySchema.extend({
         year: z.number().int().min(1986).max(2023),
         datasetPath: z.string().min(1)

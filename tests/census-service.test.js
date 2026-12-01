@@ -83,24 +83,31 @@ test("dataset queries add the scoped API key without returning it", async (t) =>
   assert.equal(JSON.stringify(response).includes("abcdefghijklmnop"), false);
 });
 
-test("public dataset queries do not require a configured API key", async (t) => {
+test("dataset queries reject a missing scoped API key", async () => {
+  const { client } = createClient();
+  await assert.rejects(
+    () => client.queryDataset({
+      year: 2023,
+      datasetPath: "cbp",
+      predicates: { for: "state:06" }
+    }),
+    /No Census API key is configured/
+  );
+});
+
+test("dataset queries reject Census HTML missing-key pages as upstream errors", async (t) => {
   const originalFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = originalFetch; });
   const { client } = createClient();
-  let requestedUrl;
-  globalThis.fetch = async (url) => {
-    requestedUrl = new URL(url);
-    return new Response(JSON.stringify([["NAME"], ["California"]]), {
-      status: 200,
-      headers: { "content-type": "application/json" }
-    });
-  };
-  await client.queryDataset({
-    year: 2023,
-    datasetPath: "cbp",
-    predicates: { for: "state:06" }
+  await client.setCredential("abcdefghijklmnop");
+  globalThis.fetch = async () => new Response("<html><title>Missing Key</title></html>", {
+    status: 200,
+    headers: { "content-type": "text/html" }
   });
-  assert.equal(requestedUrl.searchParams.has("key"), false);
+  await assert.rejects(
+    () => client.queryDataset({ year: 2023, datasetPath: "cbp", get: "NAME" }),
+    (error) => error.status === 502 && error.response?.error === "missing_or_invalid_api_key"
+  );
 });
 
 test("adapter rejects unknown dataset paths and non-read methods", async () => {
